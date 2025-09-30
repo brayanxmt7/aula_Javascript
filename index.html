@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+
+    <h1>Crie Uma Lista de Tarefa</h1>
+
+    <input type="text" id="item" placeholder="Novo item" />
+    <button onclick="adicionarItem()">Adicionar</button>
+    <ol id="lista"></ol>
+
+    <script>
+      function adicionarItem() {
+        const texto = document.getElementById("item").value;
+        const novoItem = document.createElement("li");
+        novoItem.textContent = texto;
+        document.getElementById("lista").appendChild(novoItem);
+      }
+      
+    </script>
+  </body>
+</html>
